@@ -1,0 +1,1 @@
+MegaMaxCorpInc - a CTF-box for new Linux users.
