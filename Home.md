@@ -1,1 +1,3 @@
-MegaMaxCorpInc - a CTF-box for new Linux users.
+**_MegaMaxCorpInc - a CTF-box for new Linux users._**
+
+Welcome to this wiki!
