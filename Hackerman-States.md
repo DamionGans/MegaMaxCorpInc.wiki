@@ -13,3 +13,11 @@ Installing the CTF-box and booting it first time.
 The CTF-box has been installed and the user is ready to begin his/her Linux adventure.
 ### Impact
 - The intranet root redirects to the login page of the intranet. 
+## Hacked
+### Trigger
+The /hackerman route has been opened for the first time.
+### Description
+The intranet portal has been hacked by Mr. Hackerman.
+### Impact
+- The intranet root redirects to the hackerman page (so no more normal intranet here)
+- Hackermans introduction is shown to the player.
