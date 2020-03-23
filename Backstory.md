@@ -10,6 +10,7 @@ MegaMaxCorpInc is a seller of software for businesses and households. Their 3 pr
 1. N-essential Security Pack 2020.4 Pro Plus
 2. Manage-Ur-System V5 Platina
 3. Ficefo 635 Typewriter Online (closed alpha)
+
 Apart from selling software, MegaMaxCorpInc at times helps other companies to make better software. Nobody ever could confirm this, but for commercial reasons I will not delete the previous line.
 
 # Hackerman
